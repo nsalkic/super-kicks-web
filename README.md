@@ -1,2 +1,6 @@
-# Super Kicks! (web build)
-Single-threaded Godot 4 web export of Super Kicks, an arcade soccer game for young kids. Open index.html over HTTPS (works in iOS Safari; no special headers needed).
+# Super Kicks! v4 (3D) — web build
+
+Play: https://nsalkic.github.io/super-kicks-web/ (iPhone/iPad Safari, landscape; Share → Add to Home Screen for full-screen).
+
+Godot 4.7 single-threaded Web export (Compatibility renderer). True 3D stadium and rigged, animated players.
+Characters/animations: Quaternius Universal Base Characters + Universal Animation Libraries (CC0). Font: Lilita One (OFL). Everything else generated in code.
